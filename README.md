@@ -16,7 +16,7 @@ Spatial analysis, remote sensing and geospatial application development, with fu
 
 ## Academic & Research — M.Sc. Geomatics (G2M), Université Paris 8
 
-- **[oniscani-amalgamare-toolkit](https://github.com/7gMi/oniscani-amalgamare-toolkit)** — Geo-decision toolkit assessing the viability of a voluntary municipal merger (Republic of Moldova). Python (AmalgaSim 2.6.1, compliant with Government Decision HG 925/2023) and R (Monte Carlo, Moran's I, Bayesian test). Core toolkit of my M1 dissertation (May 2026).
+- **M1 dissertation** — Geo-decision analysis of a voluntary municipal merger (Republic of Moldova), Université Paris 8, 2026. Code available on request.
 - **[jakarta-pipeline](https://github.com/7gMi/jakarta-pipeline)** — Seven-step Sentinel-2 processing pipeline for urban flood analysis in Jakarta (remote sensing, Python). IGN Remote Sensing course, M1 G2M.
 - **[grigny-lidar-nowak](https://github.com/7gMi/grigny-lidar-nowak)** — Structural characterization of Grigny's urban landscape from IGN LiDAR HD, transposing the method of Nowak et al. (2022). Python.
 
@@ -27,7 +27,7 @@ Spatial analysis, remote sensing and geospatial application development, with fu
 - **[mihaigaina.dev](https://mihaigaina.dev)** — Professional portfolio (geomatics & web), multilingual (FR / EN / RO / RU / ES).
 - **[Milena Glow Up](https://www.milenaglowup.fr)** — Showcase website (React, Vite, Tailwind CSS, Supabase). Lighthouse 95/100 mobile, 100/100 desktop.
 - **[Z-Depannage](https://z-depannage.fr)** — Roadside-assistance company website (React, Vite, Supabase).
-- **[Clad-Primeco](https://github.com/7gMi/clad-primeco)** — Construction-company website for the Irish market (React, Tailwind CSS).
+- **[Clad-Primeco](https://cladprimeco.ie)** — Construction-company website for the Irish market (React, Tailwind CSS).
 
 ---
 
