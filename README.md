@@ -18,7 +18,6 @@ Spatial analysis, remote sensing and geospatial application development, with fu
 
 - **M1 dissertation** — Geo-decision analysis of a voluntary municipal merger (Republic of Moldova), Université Paris 8, 2026. Code available on request.
 - **[jakarta-pipeline](https://github.com/7gMi/jakarta-pipeline)** — Seven-step Sentinel-2 processing pipeline for urban flood analysis in Jakarta (remote sensing, Python). IGN Remote Sensing course, M1 G2M.
-- **[grigny-lidar-nowak](https://github.com/7gMi/grigny-lidar-nowak)** — Structural characterization of Grigny's urban landscape from IGN LiDAR HD, transposing the method of Nowak et al. (2022). Python.
 
 ---
 
